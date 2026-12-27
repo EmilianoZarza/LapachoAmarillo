@@ -101,8 +101,21 @@
         <img
           src="assets/images/hero-grove.jpg"
           alt="Quintas de limones en el pedemonte de Tucumán, Argentina, al amanecer"
-          class="hero__img"
+          class="hero__img is-active"
+          data-hero-slide="0"
           fetchpriority="high"
+        />
+        <img
+          src="assets/images/packing-line.jpg"
+          alt="Línea automatizada de lavado y clasificación de limones en Tucumán"
+          class="hero__img"
+          data-hero-slide="1"
+        />
+        <img
+          src="assets/images/export-boxes.jpg"
+          alt="Cajas de limones frescas listas para exportación internacional"
+          class="hero__img"
+          data-hero-slide="2"
         />
       </div>
       <div class="hero__scrim" aria-hidden="true"></div>
@@ -119,23 +132,38 @@
               <a href="#contacto" class="btn btn--primary" data-i18n="hero.ctaPrimary">Consulta comercial</a>
               <a href="#proceso" class="btn btn--ghost-light" data-i18n="hero.ctaSecondary">Ver proceso productivo</a>
             </div>
+
+            <div class="hero-scenes" role="tablist" aria-label="Escenas destacadas de Lapacho Amarillo">
+              <button type="button" class="hero-scene is-active" data-hero-trigger="0" role="tab" aria-selected="true">
+                <span class="hero-scene__num">01</span>
+                <span class="hero-scene__label" data-i18n="hero.sc1">Fincas</span>
+              </button>
+              <button type="button" class="hero-scene" data-hero-trigger="1" role="tab" aria-selected="false">
+                <span class="hero-scene__num">02</span>
+                <span class="hero-scene__label" data-i18n="hero.sc2">Empaque</span>
+              </button>
+              <button type="button" class="hero-scene" data-hero-trigger="2" role="tab" aria-selected="false">
+                <span class="hero-scene__num">03</span>
+                <span class="hero-scene__label" data-i18n="hero.sc3">Exportación</span>
+              </button>
+            </div>
           </div>
 
           <div class="hero__stats" data-tilt data-tilt-max="4" aria-label="Cifras clave de Lapacho Amarillo">
             <div>
-              <div class="hero-stat__value">300 ha</div>
+              <div class="hero-stat__value" data-countup="300" data-suffix=" ha">300 ha</div>
               <div class="hero-stat__label" data-i18n="stats.hectares">Superficie propia cultivada</div>
             </div>
             <div>
-              <div class="hero-stat__value">9.000 m²</div>
+              <div class="hero-stat__value" data-countup="9000" data-format="dot" data-suffix=" m²">9.000 m²</div>
               <div class="hero-stat__label" data-i18n="stats.packing">Planta de empaque automatizada</div>
             </div>
             <div>
-              <div class="hero-stat__value">350</div>
+              <div class="hero-stat__value" data-countup="350">350</div>
               <div class="hero-stat__label" data-i18n="stats.containers">Contenedores exportados (2023)</div>
             </div>
             <div>
-              <div class="hero-stat__value">70+</div>
+              <div class="hero-stat__value" data-countup="70" data-suffix="+">70+</div>
               <div class="hero-stat__label" data-i18n="stats.years">Años de trayectoria agropecuaria</div>
             </div>
           </div>
@@ -196,49 +224,55 @@
 
         <div class="process-layout">
           <div class="reveal">
-            <div class="iso-stage" id="iso-stage" aria-label="Diagrama 3D interactivo de integración vertical">
-              <div class="iso-stack" id="iso-stack" data-active="2">
-                <button type="button" class="iso-layer" data-stage="0" aria-label="Etapa 1: Finca propia">
-                  <div class="iso-layer__top">
-                    <span class="iso-layer__step" data-i18n="iso.s1Step">01 · Origen</span>
-                    <span class="iso-layer__metric">300 ha</span>
+            <div class="deck-stage" id="deck-stage" aria-label="Tarjetas interactivas de integración vertical">
+              <div class="deck-stack" id="deck-stack" data-active="0">
+                <button type="button" class="deck-card" data-stage="0" data-pos="front" aria-label="Etapa 1: Fincas Propias">
+                  <div class="deck-card__media">
+                    <img src="assets/images/hero-grove.jpg" alt="Fincas propias de limón en el pedemonte tucumano" loading="lazy" />
+                    <span class="deck-card__metric">300 ha</span>
                   </div>
-                  <div>
-                    <div class="iso-layer__title" data-i18n="iso.s1Title">Fincas Propias</div>
-                    <div class="iso-layer__sub" data-i18n="iso.s1Sub">Pedemonte tucumano · Riego de última generación</div>
-                  </div>
-                </button>
-
-                <button type="button" class="iso-layer" data-stage="1" aria-label="Etapa 2: Planta de empaque">
-                  <div class="iso-layer__top">
-                    <span class="iso-layer__step" data-i18n="iso.s2Step">02 · Empaque</span>
-                    <span class="iso-layer__metric">9.000 m²</span>
-                  </div>
-                  <div>
-                    <div class="iso-layer__title" data-i18n="iso.s2Title">Packing Automatizado</div>
-                    <div class="iso-layer__sub" data-i18n="iso.s2Sub">Ruta 321 · García Fernández · HACCP &amp; FSMA</div>
+                  <div class="deck-card__body">
+                    <span class="deck-card__step" data-i18n="iso.s1Step">01 · Origen</span>
+                    <div class="deck-card__title" data-i18n="iso.s1Title">Fincas Propias</div>
+                    <p class="deck-card__sub" data-i18n="iso.s1Sub">Pedemonte tucumano · Riego de última generación</p>
                   </div>
                 </button>
 
-                <button type="button" class="iso-layer" data-stage="2" aria-label="Etapa 3: Exportación">
-                  <div class="iso-layer__top">
-                    <span class="iso-layer__step" data-i18n="iso.s3Step">03 · Exportación</span>
-                    <span class="iso-layer__metric">350 cont.</span>
+                <button type="button" class="deck-card" data-stage="1" data-pos="next" aria-label="Etapa 2: Packing Automatizado">
+                  <div class="deck-card__media">
+                    <img src="assets/images/packing-line.jpg" alt="Línea automatizada de lavado y empaque de limones" loading="lazy" />
+                    <span class="deck-card__metric">9.000 m²</span>
                   </div>
-                  <div>
-                    <div class="iso-layer__title" data-i18n="iso.s3Title">Mercados Globales</div>
-                    <div class="iso-layer__sub" data-i18n="iso.s3Sub">EE. UU., UE y mercado interno todo el año</div>
+                  <div class="deck-card__body">
+                    <span class="deck-card__step" data-i18n="iso.s2Step">02 · Empaque</span>
+                    <div class="deck-card__title" data-i18n="iso.s2Title">Packing Automatizado</div>
+                    <p class="deck-card__sub" data-i18n="iso.s2Sub">Ruta 321 · García Fernández · HACCP &amp; FSMA</p>
+                  </div>
+                </button>
+
+                <button type="button" class="deck-card" data-stage="2" data-pos="back" aria-label="Etapa 3: Mercados Globales">
+                  <div class="deck-card__media">
+                    <img src="assets/images/export-boxes.jpg" alt="Cajas de limones preparadas para exportación" loading="lazy" />
+                    <span class="deck-card__metric">350 cont.</span>
+                  </div>
+                  <div class="deck-card__body">
+                    <span class="deck-card__step" data-i18n="iso.s3Step">03 · Exportación</span>
+                    <div class="deck-card__title" data-i18n="iso.s3Title">Mercados Globales</div>
+                    <p class="deck-card__sub" data-i18n="iso.s3Sub">EE. UU., UE y mercado interno todo el año</p>
                   </div>
                 </button>
               </div>
             </div>
-            <p class="iso-hint" data-i18n="iso.hint">
-              Interactuá con las capas o elegí una etapa para explorar el detalle
-            </p>
+
+            <div class="deck-controls">
+              <button type="button" class="deck-btn" id="deck-prev" aria-label="Tarjeta anterior">‹</button>
+              <span class="deck-counter" id="deck-counter">1 / 3</span>
+              <button type="button" class="deck-btn" id="deck-next" aria-label="Siguiente tarjeta">›</button>
+            </div>
           </div>
 
           <div class="stage-list reveal" role="tablist" aria-label="Etapas del proceso productivo">
-            <button type="button" class="stage-item" data-stage-trigger="0" role="tab" aria-selected="false">
+            <button type="button" class="stage-item is-active" data-stage-trigger="0" role="tab" aria-selected="true">
               <div class="stage-item__head">
                 <span class="stage-item__title" data-i18n="process.s1Title">01. Producción en finca</span>
                 <span class="stage-item__badge">300 ha</span>
@@ -258,7 +292,7 @@
               </p>
             </button>
 
-            <button type="button" class="stage-item is-active" data-stage-trigger="2" role="tab" aria-selected="true">
+            <button type="button" class="stage-item" data-stage-trigger="2" role="tab" aria-selected="false">
               <div class="stage-item__head">
                 <span class="stage-item__title" data-i18n="process.s3Title">03. Exportación y mercado</span>
                 <span class="stage-item__badge">350 cont.</span>
@@ -282,9 +316,6 @@
             <p class="section-lead" data-i18n="fruit.lead">
               Lapacho Amarillo produce limones con destino a los principales mercados internacionales durante la campaña marzo–agosto, abasteciendo también al mercado interno todo el año.
             </p>
-            <div class="crop-note" data-i18n="fruit.note">
-              <strong>También en la identidad original:</strong> el sitio histórico de Lapacho Amarillo menciona limones y arándanos; actualmente toda la información operativa y de exportación publicada corresponde a limones frescos.
-            </div>
           </div>
 
           <div class="reveal">
@@ -574,7 +605,7 @@
           <div class="form-card reveal">
             <h3 class="form-card__title" data-i18n="form.title">Enviar una consulta</h3>
             <p class="form-card__desc" data-i18n="form.desc">
-              Validación local y protección anti-spam incorporada. Al enviar se abrirá tu correo listo para despachar a info@lapachoamarillo.com.ar.
+              Escribinos tu consulta comercial y nuestro equipo te responderá a la brevedad.
             </p>
 
             <form id="contact-form" novalidate>
@@ -643,10 +674,6 @@
               </button>
 
               <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-
-              <p class="form-security-note" data-i18n="form.securityNote">
-                Sin cookies de seguimiento ni base de datos externa. Al no requerir servidor propio, tus datos no se almacenan en terceros.
-              </p>
             </form>
           </div>
         </div>
@@ -696,6 +723,15 @@
 
       <div class="footer-bottom">
         <span>© <span id="current-year">2026</span> Lapacho Amarillo S.R.L. <span data-i18n="footer.rights">Todos los derechos reservados.</span></span>
+        <span class="footer-credit">
+          <span data-i18n="footer.devBy">Desarrollado por</span>
+          <a
+            href="https://porfolio-emiliano-zarza.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-credit__link"
+          >Emiliano Zarza</a>
+        </span>
         <span data-i18n="footer.location">Fermín Cariola 1438 · Yerba Buena · CP 4107 · Tucumán, Argentina</span>
       </div>
     </div>

@@ -28,6 +28,9 @@
       'hero.subtitle': 'Empresa familiar especializada en la producción, envasado y exportación de limones. Integración vertical de principio a fin para mercados internacionales exigentes.',
       'hero.ctaPrimary': 'Consulta comercial',
       'hero.ctaSecondary': 'Ver proceso productivo',
+      'hero.sc1': 'Fincas',
+      'hero.sc2': 'Empaque',
+      'hero.sc3': 'Exportación',
       'stats.hectares': 'Superficie propia cultivada',
       'stats.packing': 'Planta de empaque automatizada',
       'stats.containers': 'Contenedores exportados (2023)',
@@ -61,7 +64,6 @@
       'fruit.eyebrow': 'Fruta Fresca',
       'fruit.title': 'Limones de exportación, convencionales y orgánicos.',
       'fruit.lead': 'Lapacho Amarillo produce limones con destino a los principales mercados internacionales durante la campaña marzo–agosto, abasteciendo también al mercado interno todo el año.',
-      'fruit.note': 'También en la identidad original: el sitio histórico de Lapacho Amarillo menciona limones y arándanos; actualmente toda la información operativa y de exportación publicada corresponde a limones frescos.',
       'fruit.m1Label': 'Contenedores totales (2023)',
       'fruit.m1Note': 'Volumen anual de exportación de limones frescos',
       'fruit.m2Label': 'Limón convencional',
@@ -107,13 +109,12 @@
       'contact.officeLabel': 'Oficina Comercial',
       'contact.packLabel': 'Planta de Empaque',
       'form.title': 'Enviar una consulta',
-      'form.desc': 'Validación local y protección anti-spam incorporada. Al enviar se abrirá tu correo listo para despachar a info@lapachoamarillo.com.ar.',
+      'form.desc': 'Escribinos tu consulta comercial y nuestro equipo te responderá a la brevedad.',
       'form.name': 'Nombre y empresa *',
       'form.email': 'Correo electrónico *',
       'form.subject': 'Asunto',
       'form.message': 'Mensaje *',
       'form.submit': 'Preparar correo de consulta',
-      'form.securityNote': 'Sin cookies de seguimiento ni base de datos externa. Al no requerir servidor propio, tus datos no se almacenan en terceros.',
       'form.errName': 'Por favor ingresá tu nombre o empresa (mínimo 2 caracteres).',
       'form.errEmail': 'Por favor ingresá un correo electrónico válido.',
       'form.errMessage': 'Por favor escribí un mensaje de al menos 10 caracteres.',
@@ -126,6 +127,7 @@
       'footer.desc': 'Producción, empaque y exportación de limones desde Tucumán, Argentina. Empresa familiar con más de 70 años en el sector agropecuario.',
       'footer.officeShort': 'Fermín Cariola 1438 · Yerba Buena · Tucumán',
       'footer.rights': 'Todos los derechos reservados.',
+      'footer.devBy': 'Desarrollado por',
       'footer.location': 'Fermín Cariola 1438 · Yerba Buena · CP 4107 · Tucumán, Argentina',
       months: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
       gallery: [
@@ -149,6 +151,9 @@
       'hero.subtitle': 'Family-owned company specialized in the production, packaging, and export of lemons. End-to-end vertical integration for demanding international markets.',
       'hero.ctaPrimary': 'Commercial inquiry',
       'hero.ctaSecondary': 'Explore production process',
+      'hero.sc1': 'Groves',
+      'hero.sc2': 'Packing',
+      'hero.sc3': 'Export',
       'stats.hectares': 'Own cultivated hectares',
       'stats.packing': 'Automated packinghouse',
       'stats.containers': 'Exported containers (2023)',
@@ -182,7 +187,6 @@
       'fruit.eyebrow': 'Fresh Fruit',
       'fruit.title': 'Export-grade conventional and organic lemons.',
       'fruit.lead': 'Lapacho Amarillo produces lemons for major international markets during the March–August export season, while supplying the domestic market year-round.',
-      'fruit.note': 'Note from the original site: Lapacho Amarillo’s legacy site references lemons and blueberries; all currently published operational and export data covers fresh lemons.',
       'fruit.m1Label': 'Total containers (2023)',
       'fruit.m1Note': 'Annual fresh lemon export volume',
       'fruit.m2Label': 'Conventional lemons',
@@ -228,13 +232,12 @@
       'contact.officeLabel': 'Commercial Office',
       'contact.packLabel': 'Packinghouse',
       'form.title': 'Send an inquiry',
-      'form.desc': 'Includes local validation and anti-spam protection. Submitting opens your email client addressed to info@lapachoamarillo.com.ar.',
+      'form.desc': 'Send us your commercial inquiry and our team will reply promptly.',
       'form.name': 'Name & company *',
       'form.email': 'Email address *',
       'form.subject': 'Subject',
       'form.message': 'Message *',
       'form.submit': 'Prepare inquiry email',
-      'form.securityNote': 'No tracking cookies or external database. Without a custom backend server, your data is not stored by third parties.',
       'form.errName': 'Please enter your name or company (at least 2 characters).',
       'form.errEmail': 'Please enter a valid email address.',
       'form.errMessage': 'Please write a message of at least 10 characters.',
@@ -247,6 +250,7 @@
       'footer.desc': 'Production, packaging, and export of lemons from Tucumán, Argentina. Family-owned company with over 70 years in agribusiness.',
       'footer.officeShort': 'Fermín Cariola 1438 · Yerba Buena · Tucumán',
       'footer.rights': 'All rights reserved.',
+      'footer.devBy': 'Developed by',
       'footer.location': 'Fermín Cariola 1438 · Yerba Buena · CP 4107 · Tucumán, Argentina',
       months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
       gallery: [
@@ -449,59 +453,164 @@
   }
 
   /* ------------------------------------------------------------------------
-     7. 3D Layered Isometric Process Diagram (Option 3)
+     7. Interactive Hero Scene Switcher, Mouse Parallax & Count-Up Metrics
      ------------------------------------------------------------------------ */
-  const isoStack = document.getElementById('iso-stack');
-  const isoStage = document.getElementById('iso-stage');
-  const stageLayers = document.querySelectorAll('.iso-layer[data-stage]');
-  const stageTriggers = document.querySelectorAll('[data-stage-trigger]');
+  const heroSlides = Array.from(document.querySelectorAll('[data-hero-slide]'));
+  const heroTriggers = Array.from(document.querySelectorAll('[data-hero-trigger]'));
+  const heroSection = document.getElementById('inicio');
+  let heroIndex = 0;
+  let heroTimer = null;
 
-  function setActiveStage(index) {
-    if (!isoStack) return;
-    const idxStr = String(index);
-    isoStack.setAttribute('data-active', idxStr);
+  function setHeroScene(index) {
+    if (!heroSlides.length) return;
+    heroIndex = (index + heroSlides.length) % heroSlides.length;
 
-    stageTriggers.forEach((btn) => {
-      const active = btn.getAttribute('data-stage-trigger') === idxStr;
+    heroSlides.forEach((img, idx) => {
+      img.classList.toggle('is-active', idx === heroIndex);
+    });
+
+    heroTriggers.forEach((btn, idx) => {
+      const active = idx === heroIndex;
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-selected', active ? 'true' : 'false');
     });
   }
 
-  stageLayers.forEach((layer) => {
-    layer.addEventListener('click', () => {
-      const stage = layer.getAttribute('data-stage');
-      if (stage !== null) setActiveStage(stage);
+  function startHeroAutoplay() {
+    if (prefersReducedMotion || heroSlides.length < 2) return;
+    stopHeroAutoplay();
+    heroTimer = window.setInterval(() => {
+      setHeroScene(heroIndex + 1);
+    }, 6500);
+  }
+
+  function stopHeroAutoplay() {
+    if (heroTimer) {
+      window.clearInterval(heroTimer);
+      heroTimer = null;
+    }
+  }
+
+  heroTriggers.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.getAttribute('data-hero-trigger')) || 0;
+      setHeroScene(idx);
+      startHeroAutoplay();
+    });
+  });
+
+  if (heroSection) {
+    heroSection.addEventListener('mouseenter', stopHeroAutoplay);
+    heroSection.addEventListener('mouseleave', startHeroAutoplay);
+  }
+
+  startHeroAutoplay();
+
+  // Gentle cursor-driven parallax on hero background (desktop)
+  if (heroSection && heroMedia && !prefersReducedMotion && !isTouchDevice) {
+    let hRaf = null;
+    heroSection.addEventListener('mousemove', (e) => {
+      if (hRaf) return;
+      hRaf = window.requestAnimationFrame(() => {
+        const rect = heroSection.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width - 0.5;
+        const ny = (e.clientY - rect.top) / rect.height - 0.5;
+        const scrollY = (window.scrollY || window.pageYOffset) * 0.14;
+        heroMedia.style.transform =
+          'translate3d(' + (-nx * 14).toFixed(1) + 'px,' + (scrollY - ny * 10).toFixed(1) + 'px,0)';
+        hRaf = null;
+      });
+    });
+
+    heroSection.addEventListener('mouseleave', () => {
+      const scrollY = (window.scrollY || window.pageYOffset) * 0.14;
+      heroMedia.style.transform = 'translate3d(0,' + scrollY.toFixed(1) + 'px,0)';
+    });
+  }
+
+  // Animated count-up metrics on load
+  const countupEls = Array.from(document.querySelectorAll('[data-countup]'));
+  if (countupEls.length && !prefersReducedMotion) {
+    countupEls.forEach((el) => {
+      const target = Number(el.getAttribute('data-countup')) || 0;
+      const suffix = el.getAttribute('data-suffix') || '';
+      const useDot = el.getAttribute('data-format') === 'dot';
+      const duration = 1200;
+      const startTime = performance.now();
+
+      function formatVal(val) {
+        if (!useDot) return String(val) + suffix;
+        return val.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.') + suffix;
+      }
+
+      function tick(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(target * eased);
+        el.textContent = formatVal(current);
+        if (progress < 1) {
+          window.requestAnimationFrame(tick);
+        }
+      }
+
+      window.requestAnimationFrame(tick);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     7b. Interactive 3D Card Deck (Vertical Integration)
+     ------------------------------------------------------------------------ */
+  const deckStack = document.getElementById('deck-stack');
+  const deckCards = Array.from(document.querySelectorAll('.deck-card[data-stage]'));
+  const stageTriggers = Array.from(document.querySelectorAll('[data-stage-trigger]'));
+  const deckPrev = document.getElementById('deck-prev');
+  const deckNext = document.getElementById('deck-next');
+  const deckCounter = document.getElementById('deck-counter');
+  let activeStage = 0;
+
+  function setActiveStage(index) {
+    const total = deckCards.length;
+    if (!deckStack || total === 0) return;
+    activeStage = ((Number(index) % total) + total) % total;
+    deckStack.setAttribute('data-active', String(activeStage));
+
+    // Position cards so selected card glides smoothly to the front
+    deckCards.forEach((card) => {
+      const stageIdx = Number(card.getAttribute('data-stage'));
+      const rel = (stageIdx - activeStage + total) % total;
+      const pos = rel === 0 ? 'front' : rel === 1 ? 'next' : 'back';
+      card.setAttribute('data-pos', pos);
+    });
+
+    stageTriggers.forEach((btn) => {
+      const isMatch = Number(btn.getAttribute('data-stage-trigger')) === activeStage;
+      btn.classList.toggle('is-active', isMatch);
+      btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+    });
+
+    if (deckCounter) {
+      deckCounter.textContent = (activeStage + 1) + ' / ' + total;
+    }
+  }
+
+  deckCards.forEach((card) => {
+    card.addEventListener('click', () => {
+      const stage = card.getAttribute('data-stage');
+      if (stage !== null) setActiveStage(Number(stage));
     });
   });
 
   stageTriggers.forEach((btn) => {
     btn.addEventListener('click', () => {
       const stage = btn.getAttribute('data-stage-trigger');
-      if (stage !== null) setActiveStage(stage);
+      if (stage !== null) setActiveStage(Number(stage));
     });
   });
 
-  // Gentle mouse-reactive rotation on desktop
-  if (isoStage && isoStack && !prefersReducedMotion && !isTouchDevice) {
-    let isoRaf = null;
-    isoStage.addEventListener('mousemove', (e) => {
-      if (isoRaf) return;
-      isoRaf = window.requestAnimationFrame(() => {
-        const rect = isoStage.getBoundingClientRect();
-        const nx = (e.clientX - rect.left) / rect.width - 0.5;
-        const ny = (e.clientY - rect.top) / rect.height - 0.5;
-        const rotX = 54 - ny * 10;
-        const rotZ = -36 + nx * 14;
-        isoStack.style.transform = 'rotateX(' + rotX.toFixed(2) + 'deg) rotateZ(' + rotZ.toFixed(2) + 'deg)';
-        isoRaf = null;
-      });
-    });
+  if (deckPrev) deckPrev.addEventListener('click', () => setActiveStage(activeStage - 1));
+  if (deckNext) deckNext.addEventListener('click', () => setActiveStage(activeStage + 1));
 
-    isoStage.addEventListener('mouseleave', () => {
-      isoStack.style.transform = '';
-    });
-  }
+  setActiveStage(0);
 
   /* ------------------------------------------------------------------------
      8. Subtle 3D Tilt Micro-Interactions (Option 4)
