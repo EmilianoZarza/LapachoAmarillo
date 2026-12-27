@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lapacho Amarillo S.R.L. — Limones y Exportación desde Tucumán, Argentina</title>
+  <meta
+    name="description"
+    content="Lapacho Amarillo S.R.L. es una empresa familiar de Tucumán, Argentina, especializada en la producción, empaque y exportación de limones con integración vertical y certificaciones internacionales."
+  />
+  <meta name="theme-color" content="#112A20" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lapacho Amarillo S.R.L. — Limones desde Tucumán al mundo" />
+  <meta property="og:description" content="Más de 70 años de trayectoria agropecuaria. 300 hectáreas propias, planta de empaque automatizada de 9.000 m² y 350 contenedores exportados." />
+  <meta property="og:image" content="assets/images/hero-grove.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skip">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="brand" aria-label="Lapacho Amarillo S.R.L.">
+        <img
+          src="assets/images/logo-lapacho-amarillo.png"
+          alt="Lapacho Amarillo S.R.L."
+          class="brand__logo"
+          width="175"
+          height="80"
+        />
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#empresa" class="nav__link" data-i18n="nav.company">Empresa</a>
+        <a href="#proceso" class="nav__link" data-i18n="nav.process">Integración</a>
+        <a href="#fruta" class="nav__link" data-i18n="nav.fruit">Fruta Fresca</a>
+        <a href="#produccion" class="nav__link" data-i18n="nav.production">Producción</a>
+        <a href="#equipo" class="nav__link" data-i18n="nav.team">Equipo</a>
+        <a href="#contacto" class="nav__link" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Seleccionar idioma">
+          <button type="button" class="lang-switch__btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-controls="mobile-nav"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <nav class="mobile-nav__links" aria-label="Menú móvil">
+      <a href="#empresa" class="mobile-nav__link" data-i18n="nav.company">Empresa</a>
+      <a href="#proceso" class="mobile-nav__link" data-i18n="nav.process">Integración</a>
+      <a href="#fruta" class="mobile-nav__link" data-i18n="nav.fruit">Fruta Fresca</a>
+      <a href="#produccion" class="mobile-nav__link" data-i18n="nav.production">Producción</a>
+      <a href="#equipo" class="mobile-nav__link" data-i18n="nav.team">Equipo</a>
+      <a href="#contacto" class="mobile-nav__link" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="mobile-nav__meta">
+      <span data-i18n="footer.officeShort">Fermín Cariola 1438 · Yerba Buena · Tucumán</span>
+      <a href="tel:+543814253305">+54 381 4253305 / 4255326</a>
+      <a href="#" data-email-user="info" data-email-domain="lapachoamarillo.com.ar">info [at] lapachoamarillo.com.ar</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__media" id="hero-media">
+        <img
+          src="assets/images/hero-grove.jpg"
+          alt="Quintas de limones en el pedemonte de Tucumán, Argentina, al amanecer"
+          class="hero__img"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__grid">
+          <div>
+            <span class="hero__origin" data-i18n="hero.origin">Tucumán, Argentina · Exportación Citrícola</span>
+            <h1 class="hero__title" data-i18n="hero.title">Nuestros limones, del pedemonte al mundo.</h1>
+            <p class="hero__subtitle" data-i18n="hero.subtitle">
+              Empresa familiar especializada en la producción, envasado y exportación de limones. Integración vertical de principio a fin para mercados internacionales exigentes.
+            </p>
+            <div class="hero__cta-group">
+              <a href="#contacto" class="btn btn--primary" data-i18n="hero.ctaPrimary">Consulta comercial</a>
+              <a href="#proceso" class="btn btn--ghost-light" data-i18n="hero.ctaSecondary">Ver proceso productivo</a>
+            </div>
+          </div>
+
+          <div class="hero__stats" data-tilt data-tilt-max="4" aria-label="Cifras clave de Lapacho Amarillo">
+            <div>
+              <div class="hero-stat__value">300 ha</div>
+              <div class="hero-stat__label" data-i18n="stats.hectares">Superficie propia cultivada</div>
+            </div>
+            <div>
+              <div class="hero-stat__value">9.000 m²</div>
+              <div class="hero-stat__label" data-i18n="stats.packing">Planta de empaque automatizada</div>
+            </div>
+            <div>
+              <div class="hero-stat__value">350</div>
+              <div class="hero-stat__label" data-i18n="stats.containers">Contenedores exportados (2023)</div>
+            </div>
+            <div>
+              <div class="hero-stat__value">70+</div>
+              <div class="hero-stat__label" data-i18n="stats.years">Años de trayectoria agropecuaria</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Empresa / Historia -->
+    <section class="section" id="empresa">
+      <div class="container">
+        <div class="split-editorial">
+          <div class="editorial-copy reveal">
+            <span class="eyebrow" data-i18n="company.eyebrow">Quiénes Somos</span>
+            <h2 class="section-title" data-i18n="company.title">Tradición familiar con estándar internacional.</h2>
+            <p data-i18n="company.p1">
+              Lapacho Amarillo es una empresa familiar especializada en la producción, envasado y exportación de limones. Cuenta con una larga trayectoria en el sector, con más de 70 años en los negocios agropecuarios.
+            </p>
+            <p data-i18n="company.p2">
+              Comienza a insertarse en el negocio de limones hace 37 años. La integración vertical entre producción de materia prima, cosecha y proceso de empaque es garantía de un producto terminado acorde a los requerimientos de un mercado internacional exigente.
+            </p>
+
+            <div class="heritage-milestones">
+              <div>
+                <div class="milestone__num">70+</div>
+                <div class="milestone__text" data-i18n="company.m1">Años en el sector agropecuario argentino</div>
+              </div>
+              <div>
+                <div class="milestone__num">37</div>
+                <div class="milestone__text" data-i18n="company.m2">Años especializados en el negocio del limón</div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="visual-frame reveal" data-tilt data-tilt-max="5">
+            <img
+              src="assets/images/fresh-lemons.jpg"
+              alt="Limones frescos recién cosechados de Tucumán con hojas verdes"
+              loading="lazy"
+            />
+            <figcaption class="visual-frame__caption" data-i18n="company.caption">
+              Fruta seleccionada de origen propio · Pedemonte tucumano
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Layered Isometric Vertical Integration (Options 3 + 4) -->
+    <section class="section section--dark" id="proceso">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow" data-i18n="process.eyebrow">Integración Vertical</span>
+          <h2 class="section-title" data-i18n="process.title">Calidad controlada en cada capa del proceso.</h2>
+          <p class="section-lead" data-i18n="process.lead">
+            Desde el campo propio hasta el embarque internacional, cada etapa está gestionada de forma integrada para asegurar trazabilidad, productividad y consistencia.
+          </p>
+        </div>
+
+        <div class="process-layout">
+          <div class="reveal">
+            <div class="iso-stage" id="iso-stage" aria-label="Diagrama 3D interactivo de integración vertical">
+              <div class="iso-stack" id="iso-stack" data-active="2">
+                <button type="button" class="iso-layer" data-stage="0" aria-label="Etapa 1: Finca propia">
+                  <div class="iso-layer__top">
+                    <span class="iso-layer__step" data-i18n="iso.s1Step">01 · Origen</span>
+                    <span class="iso-layer__metric">300 ha</span>
+                  </div>
+                  <div>
+                    <div class="iso-layer__title" data-i18n="iso.s1Title">Fincas Propias</div>
+                    <div class="iso-layer__sub" data-i18n="iso.s1Sub">Pedemonte tucumano · Riego de última generación</div>
+                  </div>
+                </button>
+
+                <button type="button" class="iso-layer" data-stage="1" aria-label="Etapa 2: Planta de empaque">
+                  <div class="iso-layer__top">
+                    <span class="iso-layer__step" data-i18n="iso.s2Step">02 · Empaque</span>
+                    <span class="iso-layer__metric">9.000 m²</span>
+                  </div>
+                  <div>
+                    <div class="iso-layer__title" data-i18n="iso.s2Title">Packing Automatizado</div>
+                    <div class="iso-layer__sub" data-i18n="iso.s2Sub">Ruta 321 · García Fernández · HACCP &amp; FSMA</div>
+                  </div>
+                </button>
+
+                <button type="button" class="iso-layer" data-stage="2" aria-label="Etapa 3: Exportación">
+                  <div class="iso-layer__top">
+                    <span class="iso-layer__step" data-i18n="iso.s3Step">03 · Exportación</span>
+                    <span class="iso-layer__metric">350 cont.</span>
+                  </div>
+                  <div>
+                    <div class="iso-layer__title" data-i18n="iso.s3Title">Mercados Globales</div>
+                    <div class="iso-layer__sub" data-i18n="iso.s3Sub">EE. UU., UE y mercado interno todo el año</div>
+                  </div>
+                </button>
+              </div>
+            </div>
+            <p class="iso-hint" data-i18n="iso.hint">
+              Interactuá con las capas o elegí una etapa para explorar el detalle
+            </p>
+          </div>
+
+          <div class="stage-list reveal" role="tablist" aria-label="Etapas del proceso productivo">
+            <button type="button" class="stage-item" data-stage-trigger="0" role="tab" aria-selected="false">
+              <div class="stage-item__head">
+                <span class="stage-item__title" data-i18n="process.s1Title">01. Producción en finca</span>
+                <span class="stage-item__badge">300 ha</span>
+              </div>
+              <p class="stage-item__desc" data-i18n="process.s1Desc">
+                Campos ubicados en el pedemonte tucumano, en zona protegida de las heladas, con abundante disponibilidad de agua, riego de última generación y material genético de alta calidad.
+              </p>
+            </button>
+
+            <button type="button" class="stage-item" data-stage-trigger="1" role="tab" aria-selected="false">
+              <div class="stage-item__head">
+                <span class="stage-item__title" data-i18n="process.s2Title">02. Cosecha y empaque</span>
+                <span class="stage-item__badge">9.000 m²</span>
+              </div>
+              <p class="stage-item__desc" data-i18n="process.s2Desc">
+                Instalaciones con alto nivel tecnológico y automatización. La productividad, el uso eficiente de recursos y el cuidado en cada línea distinguen el producto final.
+              </p>
+            </button>
+
+            <button type="button" class="stage-item is-active" data-stage-trigger="2" role="tab" aria-selected="true">
+              <div class="stage-item__head">
+                <span class="stage-item__title" data-i18n="process.s3Title">03. Exportación y mercado</span>
+                <span class="stage-item__badge">350 cont.</span>
+              </div>
+              <p class="stage-item__desc" data-i18n="process.s3Desc">
+                Temporada de exportación de marzo a agosto y presencia en mercado interno durante todo el año, con líneas convencionales, orgánicas para EE. UU. y sin tratamiento postcosecha para UE.
+              </p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fruta Fresca & Certificaciones -->
+    <section class="section" id="fruta">
+      <div class="container">
+        <div class="fruit-overview">
+          <div class="reveal">
+            <span class="eyebrow" data-i18n="fruit.eyebrow">Fruta Fresca</span>
+            <h2 class="section-title" data-i18n="fruit.title">Limones de exportación, convencionales y orgánicos.</h2>
+            <p class="section-lead" data-i18n="fruit.lead">
+              Lapacho Amarillo produce limones con destino a los principales mercados internacionales durante la campaña marzo–agosto, abasteciendo también al mercado interno todo el año.
+            </p>
+            <div class="crop-note" data-i18n="fruit.note">
+              <strong>También en la identidad original:</strong> el sitio histórico de Lapacho Amarillo menciona limones y arándanos; actualmente toda la información operativa y de exportación publicada corresponde a limones frescos.
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="export-metrics-grid">
+              <article class="metric-card" data-tilt data-tilt-max="6">
+                <div class="metric-card__value">350</div>
+                <div class="metric-card__label" data-i18n="fruit.m1Label">Contenedores totales (2023)</div>
+                <div class="metric-card__note" data-i18n="fruit.m1Note">Volumen anual de exportación de limones frescos</div>
+              </article>
+
+              <article class="metric-card" data-tilt data-tilt-max="6">
+                <div class="metric-card__value">300</div>
+                <div class="metric-card__label" data-i18n="fruit.m2Label">Limón convencional</div>
+                <div class="metric-card__note" data-i18n="fruit.m2Note">Contenedores certificados para mercados internacionales</div>
+              </article>
+
+              <article class="metric-card" data-tilt data-tilt-max="6">
+                <div class="metric-card__value">50</div>
+                <div class="metric-card__label" data-i18n="fruit.m3Label">Orgánico y sin postcosecha</div>
+                <div class="metric-card__note" data-i18n="fruit.m3Note">Orgánico NOP para EE. UU. y sin tratamiento postcosecha para UE</div>
+              </article>
+
+              <article class="metric-card" data-tilt data-tilt-max="6">
+                <div class="metric-card__value">12 / 12</div>
+                <div class="metric-card__label" data-i18n="fruit.m4Label">Abastecimiento interno</div>
+                <div class="metric-card__note" data-i18n="fruit.m4Note">Presencia continua en el mercado interno argentino</div>
+              </article>
+            </div>
+
+            <div class="season-card" aria-label="Calendario de campaña de limones">
+              <div class="season-card__head">
+                <span class="season-card__title" data-i18n="fruit.calendarTitle">Calendario anual de campaña</span>
+                <span class="season-card__legend">
+                  <span><span class="legend-dot legend-dot--export"></span><span data-i18n="fruit.legendExport">Exportación (Mar–Ago)</span></span>
+                  <span><span class="legend-dot legend-dot--local"></span><span data-i18n="fruit.legendLocal">Mercado interno</span></span>
+                </span>
+              </div>
+              <div class="season-months" id="season-months"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificaciones -->
+        <div class="cert-grid reveal">
+          <div class="cert-card" data-tilt data-tilt-max="4">
+            <h3 class="cert-card__title" data-i18n="cert.fieldTitle">Certificaciones de Campo</h3>
+            <p class="cert-card__desc" data-i18n="cert.fieldDesc">
+              Estándares internacionales de buenas prácticas agrícolas, sustentabilidad y responsabilidad social.
+            </p>
+            <ul class="cert-list">
+              <li class="cert-tag">GlobalG.A.P.</li>
+              <li class="cert-tag">GRASP</li>
+              <li class="cert-tag">FSMA</li>
+              <li class="cert-tag">SEDEX</li>
+              <li class="cert-tag" data-i18n="cert.orgEs">Orgánico NOP</li>
+            </ul>
+          </div>
+
+          <div class="cert-card" data-tilt data-tilt-max="4">
+            <h3 class="cert-card__title" data-i18n="cert.packTitle">Certificaciones de Empaque</h3>
+            <p class="cert-card__desc" data-i18n="cert.packDesc">
+              Inocuidad alimentaria y control de procesos en nuestra planta automatizada de 9.000 m².
+            </p>
+            <ul class="cert-list">
+              <li class="cert-tag">GlobalG.A.P.</li>
+              <li class="cert-tag">GRASP</li>
+              <li class="cert-tag">FSMA</li>
+              <li class="cert-tag">Organic NOP</li>
+              <li class="cert-tag">HACCP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Producción & Galería -->
+    <section class="section section--alt" id="produccion">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="prod.eyebrow">Producción e Infraestructura</span>
+          <h2 class="section-title" data-i18n="prod.title">Tecnología y entorno privilegiado en Tucumán.</h2>
+          <p class="section-lead" data-i18n="prod.lead">
+            Nuestras 300 hectáreas en el pedemonte tucumano cuentan con alta calidad genética para maximizar el volumen y la calidad de la fruta. La planta de empaque de 9.000 m² combina automatización y eficiencia de recursos.
+          </p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button
+            type="button"
+            class="gallery-card gallery-card--wide"
+            data-tilt
+            data-tilt-max="3"
+            data-lightbox-index="0"
+          >
+            <img src="assets/images/hero-grove.jpg" alt="Fincas de limón en el pedemonte tucumano" loading="lazy" />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__kicker" data-i18n="gal.g1K">Fincas · 300 ha</span>
+              <span class="gallery-card__title" data-i18n="gal.g1T">Pedemonte tucumano protegido de heladas</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card gallery-card--tall"
+            data-tilt
+            data-tilt-max="3"
+            data-lightbox-index="1"
+          >
+            <img src="assets/images/packing-line.jpg" alt="Línea automatizada de lavado y selección de limones" loading="lazy" />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__kicker" data-i18n="gal.g2K">Proceso · 9.000 m²</span>
+              <span class="gallery-card__title" data-i18n="gal.g2T">Línea de lavado y clasificación</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card gallery-card--half"
+            data-tilt
+            data-tilt-max="3"
+            data-lightbox-index="2"
+          >
+            <img src="assets/images/export-boxes.jpg" alt="Cajas de limones frescas listas para exportación" loading="lazy" />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__kicker" data-i18n="gal.g3K">Empaque</span>
+              <span class="gallery-card__title" data-i18n="gal.g3T">Embalaje listo para exportación</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card gallery-card--half"
+            data-tilt
+            data-tilt-max="3"
+            data-lightbox-index="3"
+          >
+            <img src="assets/images/fresh-lemons.jpg" alt="Detalle de limones frescos de exportación" loading="lazy" />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__kicker" data-i18n="gal.g4K">Producto</span>
+              <span class="gallery-card__title" data-i18n="gal.g4T">Calidad y frescura de origen</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipo -->
+    <section class="section" id="equipo">
+      <div class="container">
+        <div class="team-layout">
+          <div class="reveal">
+            <span class="eyebrow" data-i18n="team.eyebrow">Nuestro Equipo</span>
+            <h2 class="section-title" data-i18n="team.title">Dirección familiar y especialistas en toda la cadena.</h2>
+            <p class="section-lead" data-i18n="team.lead">
+              La compañía es dirigida por la familia propietaria y gestionada por equipos especializados en cada área operativa y comercial, con capacitación continua de todo nuestro personal.
+            </p>
+          </div>
+
+          <div class="team-pillars reveal">
+            <div class="pillar-card" data-tilt data-tilt-max="5">
+              <h3 class="pillar-card__title" data-i18n="team.p1T">Producción y cosecha</h3>
+              <p class="pillar-card__desc" data-i18n="team.p1D">Manejo agronómico, riego, sanidad y cosecha en momento óptimo.</p>
+            </div>
+            <div class="pillar-card" data-tilt data-tilt-max="5">
+              <h3 class="pillar-card__title" data-i18n="team.p2T">Empaque e inocuidad</h3>
+              <p class="pillar-card__desc" data-i18n="team.p2D">Selección automatizada bajo protocolos HACCP, FSMA y GlobalG.A.P.</p>
+            </div>
+            <div class="pillar-card" data-tilt data-tilt-max="5">
+              <h3 class="pillar-card__title" data-i18n="team.p3T">Comercio internacional</h3>
+              <p class="pillar-card__desc" data-i18n="team.p3D">Logística, documentación y relación directa con importadores.</p>
+            </div>
+            <div class="pillar-card" data-tilt data-tilt-max="5">
+              <h3 class="pillar-card__title" data-i18n="team.p4T">Administración</h3>
+              <p class="pillar-card__desc" data-i18n="team.p4D">Gestión financiera y formación permanente del equipo de trabajo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section--alt" id="contacto">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="contact.eyebrow">Contacto Directo</span>
+          <h2 class="section-title" data-i18n="contact.title">Hablemos sobre la próxima campaña.</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Comunicación directa con nuestros socios gerentes o a través del formulario comercial.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="partner-cards">
+              <!-- Socio 1: teléfono corregido (sin el 381 duplicado) + WhatsApp real -->
+              <article class="partner-card" data-tilt data-tilt-max="3">
+                <div>
+                  <div class="partner-card__role" data-i18n="contact.role">Socio Gerente</div>
+                  <div class="partner-card__name">María Pía Antoni</div>
+                  <div class="partner-card__meta">
+                    <a href="tel:+5493815045820">+54 9 381 5045820</a>
+                    <a href="#" data-email-user="maria" data-email-domain="lapachoamarillo.com.ar">maria [at] lapachoamarillo.com.ar</a>
+                  </div>
+                </div>
+                <a
+                  href="https://wa.me/5493815045820"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="wa-btn"
+                  aria-label="Enviar WhatsApp a María Pía Antoni"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.5-1.18A10 10 0 1 0 12 2Zm5.2 14.12c-.22.62-1.28 1.2-1.76 1.26-.46.06-1.02.1-1.64-.1a14.8 14.8 0 0 1-1.48-.55c-2.6-1.12-4.3-3.74-4.43-3.91-.13-.17-1.06-1.4-1.06-2.68 0-1.27.67-1.9.9-2.16.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.6.45.22.52.75 1.8.82 1.93.06.13.1.28.02.45-.08.17-.13.28-.26.43-.13.15-.27.34-.39.46-.13.13-.26.27-.11.53.15.26.67 1.1 1.44 1.78 1 .88 1.82 1.16 2.08 1.29.26.13.41.11.56-.07.15-.17.64-.75.81-1.01.17-.26.34-.22.58-.13.24.09 1.5.7 1.76.83.26.13.43.2.49.3.06.11.06.62-.16 1.24Z" />
+                  </svg>
+                  WhatsApp
+                </a>
+              </article>
+
+              <!-- Socio 2 -->
+              <article class="partner-card" data-tilt data-tilt-max="3">
+                <div>
+                  <div class="partner-card__role" data-i18n="contact.role">Socio Gerente</div>
+                  <div class="partner-card__name">Marcos Antoni</div>
+                  <div class="partner-card__meta">
+                    <a href="tel:+5493815045817">+54 9 381 5045817</a>
+                    <a href="#" data-email-user="marcosagustin" data-email-domain="lapachoamarillo.com.ar">marcosagustin [at] lapachoamarillo.com.ar</a>
+                  </div>
+                </div>
+                <a
+                  href="https://wa.me/5493815045817"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="wa-btn"
+                  aria-label="Enviar WhatsApp a Marcos Antoni"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.5-1.18A10 10 0 1 0 12 2Zm5.2 14.12c-.22.62-1.28 1.2-1.76 1.26-.46.06-1.02.1-1.64-.1a14.8 14.8 0 0 1-1.48-.55c-2.6-1.12-4.3-3.74-4.43-3.91-.13-.17-1.06-1.4-1.06-2.68 0-1.27.67-1.9.9-2.16.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.6.45.22.52.75 1.8.82 1.93.06.13.1.28.02.45-.08.17-.13.28-.26.43-.13.15-.27.34-.39.46-.13.13-.26.27-.11.53.15.26.67 1.1 1.44 1.78 1 .88 1.82 1.16 2.08 1.29.26.13.41.11.56-.07.15-.17.64-.75.81-1.01.17-.26.34-.22.58-.13.24.09 1.5.7 1.76.83.26.13.43.2.49.3.06.11.06.62-.16 1.24Z" />
+                  </svg>
+                  WhatsApp
+                </a>
+              </article>
+
+              <!-- Socio 3 -->
+              <article class="partner-card" data-tilt data-tilt-max="3">
+                <div>
+                  <div class="partner-card__role" data-i18n="contact.role">Socio Gerente</div>
+                  <div class="partner-card__name">Juan Pablo Antoni</div>
+                  <div class="partner-card__meta">
+                    <a href="tel:+5493815045818">+54 9 381 5045818</a>
+                    <a href="#" data-email-user="juanpablo" data-email-domain="lapachoamarillo.com.ar">juanpablo [at] lapachoamarillo.com.ar</a>
+                  </div>
+                </div>
+                <a
+                  href="https://wa.me/5493815045818"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="wa-btn"
+                  aria-label="Enviar WhatsApp a Juan Pablo Antoni"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.5-1.18A10 10 0 1 0 12 2Zm5.2 14.12c-.22.62-1.28 1.2-1.76 1.26-.46.06-1.02.1-1.64-.1a14.8 14.8 0 0 1-1.48-.55c-2.6-1.12-4.3-3.74-4.43-3.91-.13-.17-1.06-1.4-1.06-2.68 0-1.27.67-1.9.9-2.16.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.6.45.22.52.75 1.8.82 1.93.06.13.1.28.02.45-.08.17-.13.28-.26.43-.13.15-.27.34-.39.46-.13.13-.26.27-.11.53.15.26.67 1.1 1.44 1.78 1 .88 1.82 1.16 2.08 1.29.26.13.41.11.56-.07.15-.17.64-.75.81-1.01.17-.26.34-.22.58-.13.24.09 1.5.7 1.76.83.26.13.43.2.49.3.06.11.06.62-.16 1.24Z" />
+                  </svg>
+                  WhatsApp
+                </a>
+              </article>
+            </div>
+
+            <div class="locations-grid">
+              <div class="location-card">
+                <strong data-i18n="contact.officeLabel">Oficina Comercial</strong>
+                Fermín Cariola 1438<br />
+                Yerba Buena (CP 4107)<br />
+                Tucumán, Argentina<br />
+                <a href="tel:+543814253305">+54 381 4253305 / 4255326</a>
+              </div>
+              <div class="location-card">
+                <strong data-i18n="contact.packLabel">Planta de Empaque</strong>
+                Ruta 321<br />
+                García Fernández<br />
+                Tucumán, Argentina<br />
+                <a href="#" data-email-user="info" data-email-domain="lapachoamarillo.com.ar">info [at] lapachoamarillo.com.ar</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario B2B sin base de datos (listo para mailto o endpoint serverless) -->
+          <div class="form-card reveal">
+            <h3 class="form-card__title" data-i18n="form.title">Enviar una consulta</h3>
+            <p class="form-card__desc" data-i18n="form.desc">
+              Validación local y protección anti-spam incorporada. Al enviar se abrirá tu correo listo para despachar a info@lapachoamarillo.com.ar.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <!-- Honeypot anti-bot -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="name" data-i18n="form.name">Nombre y empresa *</label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  minlength="2"
+                  maxlength="100"
+                  autocomplete="name"
+                  placeholder="Juan Pérez — Importadora S.A."
+                />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="email" data-i18n="form.email">Correo electrónico *</label>
+                <input
+                  class="form-input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  maxlength="120"
+                  autocomplete="email"
+                  placeholder="compras@empresa.com"
+                />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="subject" data-i18n="form.subject">Asunto</label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  maxlength="120"
+                  placeholder="Consulta campaña de exportación"
+                />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="message" data-i18n="form.message">Mensaje *</label>
+                <textarea
+                  class="form-textarea"
+                  id="message"
+                  name="message"
+                  required
+                  minlength="10"
+                  maxlength="1500"
+                  placeholder="Contanos el mercado destino, volumen estimado o tipo de fruta (convencional / orgánica)."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--dark" style="width: 100%;" data-i18n="form.submit">
+                Preparar correo de consulta
+              </button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+              <p class="form-security-note" data-i18n="form.securityNote">
+                Sin cookies de seguimiento ni base de datos externa. Al no requerir servidor propio, tus datos no se almacenan en terceros.
+              </p>
+            </form>
+          </div>
+        </div>
+
+        <div class="map-wrap reveal">
+          <iframe
+            title="Ubicación de Lapacho Amarillo S.R.L. en Yerba Buena, Tucumán"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            sandbox="allow-scripts allow-same-origin allow-popups"
+            src="https://maps.google.com/maps?q=Ferm%C3%ADn%20Cariola%201438%2C%20T4107%20Yerba%20Buena%2C%20Tucum%C3%A1n%2C%20Argentina&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#inicio" class="footer-logo" aria-label="Lapacho Amarillo S.R.L.">
+            <img
+              src="assets/images/logo-lapacho-amarillo.png"
+              alt="Lapacho Amarillo S.R.L."
+              width="175"
+              height="80"
+              loading="lazy"
+            />
+          </a>
+          <div class="footer-brand__title">Lapacho Amarillo S.R.L.</div>
+          <p class="footer-brand__text" data-i18n="footer.desc">
+            Producción, empaque y exportación de limones desde Tucumán, Argentina. Empresa familiar con más de 70 años en el sector agropecuario.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Enlaces del pie de página">
+          <a href="#empresa" data-i18n="nav.company">Empresa</a>
+          <a href="#proceso" data-i18n="nav.process">Integración</a>
+          <a href="#fruta" data-i18n="nav.fruit">Fruta Fresca</a>
+          <a href="#produccion" data-i18n="nav.production">Producción</a>
+          <a href="#equipo" data-i18n="nav.team">Equipo</a>
+          <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> Lapacho Amarillo S.R.L. <span data-i18n="footer.rights">Todos los derechos reservados.</span></span>
+        <span data-i18n="footer.location">Fermín Cariola 1438 · Yerba Buena · CP 4107 · Tucumán, Argentina</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions (properly stacked, zero overlap) -->
+  <div class="fab-group">
+    <button type="button" class="fab fab--top" id="back-to-top" aria-label="Volver arriba">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 15-6-6-6 6" />
+      </svg>
+    </button>
+    <a
+      href="https://wa.me/5493815045817"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="fab fab--wa"
+      aria-label="Contactar por WhatsApp"
+    >
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.5-1.18A10 10 0 1 0 12 2Zm5.2 14.12c-.22.62-1.28 1.2-1.76 1.26-.46.06-1.02.1-1.64-.1a14.8 14.8 0 0 1-1.48-.55c-2.6-1.12-4.3-3.74-4.43-3.91-.13-.17-1.06-1.4-1.06-2.68 0-1.27.67-1.9.9-2.16.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.6.45.22.52.75 1.8.82 1.93.06.13.1.28.02.45-.08.17-.13.28-.26.43-.13.15-.27.34-.39.46-.13.13-.26.27-.11.53.15.26.67 1.1 1.44 1.78 1 .88 1.82 1.16 2.08 1.29.26.13.41.11.56-.07.15-.17.64-.75.81-1.01.17-.26.34-.22.58-.13.24.09 1.5.7 1.76.83.26.13.43.2.49.3.06.11.06.62-.16 1.24Z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galería de imágenes" aria-hidden="true">
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Cerrar galería">×</button>
+    <button type="button" class="lightbox__nav lightbox__prev" id="lightbox-prev" aria-label="Imagen anterior">‹</button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" class="lightbox__img" id="lightbox-img" />
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__next" id="lightbox-next" aria-label="Siguiente imagen">›</button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
